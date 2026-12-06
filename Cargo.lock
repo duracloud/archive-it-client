@@ -56,7 +56,7 @@ dependencies = [
  "futures",
  "futures-core",
  "futures-util",
- "http 1.5.0",
+ "http 1.6.0",
  "http-ferry",
  "reqwest",
  "serde",
@@ -135,7 +135,7 @@ dependencies = [
  "bytes",
  "fastrand",
  "hex",
- "http 1.5.0",
+ "http 1.6.0",
  "sha1 0.10.6",
  "time",
  "tokio",
@@ -197,7 +197,7 @@ dependencies = [
  "bytes-utils",
  "fastrand",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 0.4.6",
  "http-body 1.0.1",
  "percent-encoding",
@@ -232,7 +232,7 @@ dependencies = [
  "hex",
  "hmac",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "lru",
  "percent-encoding",
@@ -262,7 +262,7 @@ dependencies = [
  "bytes",
  "fastrand",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "regex-lite",
  "tracing",
 ]
@@ -287,7 +287,7 @@ dependencies = [
  "bytes",
  "fastrand",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "regex-lite",
  "tracing",
 ]
@@ -313,7 +313,7 @@ dependencies = [
  "aws-types",
  "fastrand",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "regex-lite",
  "tracing",
 ]
@@ -334,7 +334,7 @@ dependencies = [
  "hex",
  "hmac",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "percent-encoding",
  "sha2",
  "time",
@@ -363,7 +363,7 @@ dependencies = [
  "bytes",
  "crc-fast",
  "hex",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "http-body-util",
  "md-5",
@@ -397,7 +397,7 @@ dependencies = [
  "bytes-utils",
  "futures-core",
  "futures-util",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "http-body-util",
  "percent-encoding",
@@ -418,7 +418,7 @@ dependencies = [
  "aws-smithy-types",
  "bytes",
  "h2",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "hyper",
  "hyper-rustls",
@@ -501,7 +501,7 @@ dependencies = [
  "bytes",
  "fastrand",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 0.4.6",
  "http-body 1.0.1",
  "http-body-util",
@@ -522,7 +522,7 @@ dependencies = [
  "aws-smithy-types",
  "bytes",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "pin-project-lite",
  "tokio",
  "tracing",
@@ -548,7 +548,7 @@ checksum = "7442cb268338f0eb8278140a107c046756aa01093d8ef5e99628d34ae09c94f5"
 dependencies = [
  "aws-smithy-runtime-api",
  "aws-smithy-types",
- "http 1.5.0",
+ "http 1.6.0",
 ]
 
 [[package]]
@@ -562,7 +562,7 @@ dependencies = [
  "bytes-utils",
  "futures-core",
  "http 0.2.12",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 0.4.6",
  "http-body 1.0.1",
  "http-body-util",
@@ -1190,7 +1190,7 @@ dependencies = [
  "fnv",
  "futures-core",
  "futures-sink",
- "http 1.5.0",
+ "http 1.6.0",
  "indexmap",
  "slab",
  "tokio",
@@ -1275,9 +1275,9 @@ dependencies = [
 
 [[package]]
 name = "http"
-version = "1.5.0"
+version = "1.6.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "918d3568bebf352712bc2ef3d46a8bcf1a75b373be6539de198e9105cbbf9ce0"
+checksum = "a07dc2d082802d1782faa5b3c8ac252f3a4fc89f51e76c3f37dc2d1a5b857c05"
 dependencies = [
  "bytes",
  "itoa",
@@ -1301,7 +1301,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "1efedce1fb8e6913f23e0c92de8e62cd5b772a67e7b3946df930a62566c93184"
 dependencies = [
  "bytes",
- "http 1.5.0",
+ "http 1.6.0",
 ]
 
 [[package]]
@@ -1312,7 +1312,7 @@ checksum = "b021d93e26becf5dc7e1b75b1bed1fd93124b374ceb73f43d4d4eafec896a64a"
 dependencies = [
  "bytes",
  "futures-core",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "pin-project-lite",
 ]
@@ -1329,7 +1329,7 @@ dependencies = [
  "aws-smithy-types",
  "futures-core",
  "futures-util",
- "http 1.5.0",
+ "http 1.6.0",
  "md-5",
  "reqwest",
  "sha1 0.11.0",
@@ -1370,7 +1370,7 @@ dependencies = [
  "futures-channel",
  "futures-core",
  "h2",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "httparse",
  "httpdate",
@@ -1387,7 +1387,7 @@ version = "0.27.9"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "33ca68d021ef39cf6463ab54c1d0f5daf03377b70561305bb89a8f83aab66e0f"
 dependencies = [
- "http 1.5.0",
+ "http 1.6.0",
  "hyper",
  "hyper-util",
  "rustls",
@@ -1407,7 +1407,7 @@ dependencies = [
  "bytes",
  "futures-channel",
  "futures-util",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "hyper",
  "ipnet",
@@ -2037,7 +2037,7 @@ dependencies = [
  "bytes",
  "futures-core",
  "futures-util",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "http-body-util",
  "hyper",
@@ -2625,7 +2625,7 @@ dependencies = [
  "bitflags",
  "bytes",
  "futures-util",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body 1.0.1",
  "pin-project-lite",
  "tower",
@@ -3161,7 +3161,7 @@ dependencies = [
  "base64 0.22.1",
  "deadpool",
  "futures",
- "http 1.5.0",
+ "http 1.6.0",
  "http-body-util",
  "hyper",
  "hyper-util",
